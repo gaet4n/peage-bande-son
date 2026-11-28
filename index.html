@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14100d">
+<title>Bande-son du Péage</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <svg class="voile" viewBox="0 0 64 40" aria-hidden="true">
+    <path d="M6 36 L16 22 L24 6 L30 20 L36 4 L46 22 L58 36 Z" fill="currentColor"/>
+    <path d="M18 34 L22 18 M28 34 L29 22 M36 34 L36 18 M44 34 L42 24" stroke="#14100d" stroke-width="1.6" opacity=".55"/>
+    <path d="M0 38 H64" stroke="#5c7d92" stroke-width="2"/>
+  </svg>
+  <div class="titres">
+    <div class="livre">LE PÉAGE</div>
+    <div class="sous">Bande-son</div>
+  </div>
+</header>
+
+<main>
+  <!-- ÉCOUTE -->
+  <section id="v-ecoute" class="vue active">
+    <div class="repere">
+      <div class="note">♪</div>
+      <button id="num" class="num" aria-label="Choisir le repère">1</button>
+    </div>
+    <div id="amb" class="amb">Le Fleuve</div>
+    <div id="chap" class="chap">Prologue · Rigaud</div>
+
+    <div class="piste">
+      <div id="piste" class="piste-nom">—</div>
+      <div class="barre"><div id="barre"></div></div>
+    </div>
+
+    <div id="secours" class="secours" hidden>
+      <p id="secours-txt"></p>
+      <div class="ligne">
+        <button id="btn-yt" class="btn" hidden>Ouvrir la playlist YouTube</button>
+        <button id="btn-ajout" class="btn">Ajouter des morceaux</button>
+      </div>
+    </div>
+
+    <div class="cmd">
+      <button id="prev" class="rond" aria-label="Repère précédent">
+        <svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg>
+      </button>
+      <button id="play" class="rond grand" aria-label="Lecture">
+        <svg id="ico-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        <svg id="ico-pause" viewBox="0 0 24 24" style="display:none"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+      </button>
+      <div class="vol">
+        <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zm12 3a4 4 0 0 0-2-3.5v7A4 4 0 0 0 16 12z" fill="currentColor"/></svg>
+        <input id="volume" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume">
+      </div>
+    </div>
+
+    <button id="next" class="suivant">Suivant <span>♪</span></button>
+    <p class="astuce">À chaque nouveau ♪ dans le livre : <b>Suivant</b>, ou « piste suivante » sur tes écouteurs.</p>
+  </section>
+
+  <!-- AMBIANCES -->
+  <section id="v-amb" class="vue">
+    <h2>Les ambiances</h2>
+    <p class="intro">Pour chaque ambiance, ajoute tes morceaux (ils restent sur ton téléphone) et, si tu veux, colle le lien de ta playlist YouTube en secours.</p>
+    <div id="liste-amb"></div>
+    <h2>Réglages</h2>
+    <div class="reglage">
+      <label for="fondu">Fondu entre deux ambiances : <b id="fondu-v">4</b> s</label>
+      <input id="fondu" type="range" min="0" max="10" step="1" value="4">
+    </div>
+    <div class="reglage">
+      <label><input id="alea" type="checkbox" checked> Morceaux dans le désordre</label>
+    </div>
+    <div class="reglage">
+      <span id="stockage" class="petit"></span>
+    </div>
+  </section>
+
+  <!-- AIDE -->
+  <section id="v-aide" class="vue">
+    <h2>Mode d'emploi</h2>
+    <ol class="aide">
+      <li><b>Installer l'appli.</b> Dans Brave, menu ⋮ → « Ajouter à l'écran d'accueil ». Elle marche ensuite sans Internet.</li>
+      <li><b>Mettre ta musique.</b> Onglet « Ambiances » : pour chacune, « Ajouter des morceaux » et choisis les fichiers (tu peux en sélectionner plusieurs d'un coup). Rien n'est envoyé sur Internet.</li>
+      <li><b>Lire.</b> Ouvre le livre. Au premier ♪, appuie sur ▶. À chaque nouveau ♪, appuie sur <b>Suivant</b> ou sur « piste suivante » de tes écouteurs (souvent un double appui). Le numéro de l'appli doit être celui du livre ; sinon touche le grand numéro pour te recaler.</li>
+      <li><b>Écran éteint.</b> La musique continue. Si Android la coupe au bout d'un moment : Paramètres → Applications → Brave → Batterie → « Non restreinte ».</li>
+      <li><b>Secours YouTube.</b> Si une ambiance n'a pas encore de fichiers, l'appli propose d'ouvrir ta playlist YouTube. Pour qu'elle continue écran éteint : Brave → Paramètres → Médias → « Lecture en arrière-plan ».</li>
+    </ol>
+    <p class="petit">Rien de l'histoire n'est montré ici : l'appli n'affiche jamais l'ambiance d'un repère avant que tu y sois.</p>
+  </section>
+</main>
+
+<nav class="onglets">
+  <button data-vue="v-ecoute" class="actif">Écoute</button>
+  <button data-vue="v-amb">Ambiances</button>
+  <button data-vue="v-aide">Aide</button>
+</nav>
+
+<!-- Choix du repère -->
+<div id="feuille" class="feuille" hidden>
+  <div class="feuille-boite">
+    <div class="feuille-tete">
+      <h3>Aller au chapitre</h3>
+      <button id="fermer" class="x" aria-label="Fermer">✕</button>
+    </div>
+    <div id="grille-chap" class="grille"></div>
+    <div id="reperes-chap" class="reperes"></div>
+  </div>
+</div>
+
+<input id="fichiers" type="file" accept="audio/*" multiple hidden>
+<audio id="a0" preload="auto"></audio>
+<audio id="a1" preload="auto"></audio>
+<script src="app.js"></script>
+</body>
+</html>

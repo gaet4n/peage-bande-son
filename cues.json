@@ -1,0 +1,821 @@
+{
+ "titre": "Le Péage",
+ "ambiances": [
+  {
+   "cle": "hauts",
+   "nom": "Les Hauts",
+   "desc": "Le vent sur les collines, les chevauchées, Lancerre. Mélancolie et espoir.",
+   "quoi": "Des thèmes calmes et nobles : cordes, flûte, cornemuse douce. Par exemple Game of Thrones « Winterfell », Skyrim « Far Horizons » et « Secunda », la BO d'Outlander.",
+   "recherche": "medieval celtic ambient music"
+  },
+  {
+   "cle": "fleuve",
+   "nom": "Le Fleuve",
+   "desc": "La brume, l'eau lente, la forêt noyée, le peuple des Noues. Le mystère.",
+   "quoi": "De l'ambient aquatique : flûtes, tambours lointains, voix sans paroles. Par exemple Wardruna (les morceaux calmes), Lisa Gerrard, la BO de The Last Kingdom.",
+   "recherche": "dark swamp ambient music tribal"
+  },
+  {
+   "cle": "sel",
+   "nom": "Le Sel",
+   "desc": "Le désert blanc, la chaleur, les mirages, Sauneterre.",
+   "quoi": "Du doudouk, des voix orientales, des nappes chaudes. Par exemple la BO de Dune (Hans Zimmer), de Gladiator (Lisa Gerrard), de Kingdom of Heaven.",
+   "recherche": "desert ambient music duduk"
+  },
+  {
+   "cle": "monts",
+   "nom": "Les Monts",
+   "desc": "La neige, le granit, les mines, le froid, la solitude.",
+   "quoi": "Du nordique : chants de gorge, cordes froides. Par exemple Wardruna, la BO de Skyrim, la BO de Frostpunk.",
+   "recherche": "nordic winter ambient music"
+  },
+  {
+   "cle": "pouvoir",
+   "nom": "Le Pouvoir",
+   "desc": "Les châteaux, les conseils, les dettes, les secrets, les procès.",
+   "quoi": "L'intrigue façon Game of Thrones : piano grave, cordes tendues. Par exemple « Light of the Seven », « The Rains of Castamere », le générique en version lente.",
+   "recherche": "game of thrones intrigue music"
+  },
+  {
+   "cle": "fete",
+   "nom": "Les Festins",
+   "desc": "Les tavernes, les banquets, la musique de cour.",
+   "quoi": "Du luth, de la vielle, des danses médiévales, des chansons de taverne sans paroles. Par exemple « The Bear and the Maiden Fair » en instrumental.",
+   "recherche": "medieval tavern music"
+  },
+  {
+   "cle": "traque",
+   "nom": "La Traque",
+   "desc": "La chasse, l'attente, quelque chose approche.",
+   "quoi": "Du suspense lent : percussions sourdes, battements, nappes graves. Par exemple les BO de The Revenant et de Sicario, les moments de suspense de Jurassic Park.",
+   "recherche": "dark suspense ambient music"
+  },
+  {
+   "cle": "geants",
+   "nom": "Les Géants",
+   "desc": "L'émerveillement et l'effroi devant les grandes bêtes.",
+   "quoi": "Des grands thèmes lents et majestueux, des chœurs graves. Par exemple Jurassic Park (John Williams), Godzilla (2014), Arrival.",
+   "recherche": "epic awe music jurassic park"
+  },
+  {
+   "cle": "bataille",
+   "nom": "La Bataille",
+   "desc": "Les assauts, les combats, les embuscades.",
+   "quoi": "Des tambours, des cuivres, des chœurs épiques. Par exemple Game of Thrones « Battle of the Bastards » et « Hardhome », Two Steps from Hell, Heilung.",
+   "recherche": "epic battle music game of thrones"
+  },
+  {
+   "cle": "nuit",
+   "nom": "La Nuit",
+   "desc": "Les confidences, le désir, les nuits blanches.",
+   "quoi": "Du violoncelle lent, de la harpe, du piano doux, intime. Par exemple les pièces douces de Max Richter, Ólafur Arnalds.",
+   "recherche": "slow cello night music"
+  },
+  {
+   "cle": "cendres",
+   "nom": "Les Cendres",
+   "desc": "Le deuil, les funérailles, l'après-bataille.",
+   "quoi": "Un requiem, un violoncelle seul, des voix tristes. Par exemple Game of Thrones « Goodbye Brother », Max Richter « On the Nature of Daylight ».",
+   "recherche": "sad medieval music"
+  }
+ ],
+ "chapitres": [
+  {
+   "n": 0,
+   "titre": "Prologue · Rigaud"
+  },
+  {
+   "n": 1,
+   "titre": "Chapitre 1 · Bastien"
+  },
+  {
+   "n": 2,
+   "titre": "Chapitre 2 · Jehan"
+  },
+  {
+   "n": 3,
+   "titre": "Chapitre 3 · Odon"
+  },
+  {
+   "n": 4,
+   "titre": "Chapitre 4 · Renaude"
+  },
+  {
+   "n": 5,
+   "titre": "Chapitre 5 · Ouen"
+  },
+  {
+   "n": 6,
+   "titre": "Chapitre 6 · Merle"
+  },
+  {
+   "n": 7,
+   "titre": "Chapitre 7 · Isaure"
+  },
+  {
+   "n": 8,
+   "titre": "Chapitre 8 · Hersende"
+  },
+  {
+   "n": 9,
+   "titre": "Chapitre 9 · Bastien"
+  },
+  {
+   "n": 10,
+   "titre": "Chapitre 10 · Jehan"
+  },
+  {
+   "n": 11,
+   "titre": "Chapitre 11 · Odon"
+  },
+  {
+   "n": 12,
+   "titre": "Chapitre 12 · Ouen"
+  },
+  {
+   "n": 13,
+   "titre": "Chapitre 13 · Merle"
+  },
+  {
+   "n": 14,
+   "titre": "Chapitre 14 · Renaude"
+  },
+  {
+   "n": 15,
+   "titre": "Chapitre 15 · Bastien"
+  },
+  {
+   "n": 16,
+   "titre": "Chapitre 16 · Ouen"
+  },
+  {
+   "n": 17,
+   "titre": "Chapitre 17 · Bastien"
+  },
+  {
+   "n": 18,
+   "titre": "Chapitre 18 · Merle"
+  },
+  {
+   "n": 19,
+   "titre": "Chapitre 19 · Ouen"
+  },
+  {
+   "n": 20,
+   "titre": "Chapitre 20 · Jehan"
+  },
+  {
+   "n": 21,
+   "titre": "Chapitre 21 · Renaude"
+  },
+  {
+   "n": 22,
+   "titre": "Chapitre 22 · Bastien"
+  },
+  {
+   "n": 23,
+   "titre": "Chapitre 23 · Merle"
+  },
+  {
+   "n": 24,
+   "titre": "Chapitre 24 · Ouen"
+  },
+  {
+   "n": 25,
+   "titre": "Chapitre 25 · Odon"
+  },
+  {
+   "n": 26,
+   "titre": "Chapitre 26 · Hersende"
+  },
+  {
+   "n": 27,
+   "titre": "Chapitre 27 · Bastien"
+  },
+  {
+   "n": 28,
+   "titre": "Chapitre 28 · Jehan"
+  },
+  {
+   "n": 29,
+   "titre": "Chapitre 29 · Isaure"
+  },
+  {
+   "n": 30,
+   "titre": "Chapitre 30 · Renaude"
+  },
+  {
+   "n": 31,
+   "titre": "Chapitre 31 · Hersende"
+  },
+  {
+   "n": 32,
+   "titre": "Chapitre 32 · Merle"
+  },
+  {
+   "n": 33,
+   "titre": "Chapitre 33 · Hersende"
+  },
+  {
+   "n": 34,
+   "titre": "Chapitre 34 · Jehan"
+  },
+  {
+   "n": 35,
+   "titre": "Chapitre 35 · Odon"
+  },
+  {
+   "n": 36,
+   "titre": "Chapitre 36 · Ouen"
+  },
+  {
+   "n": 37,
+   "titre": "Chapitre 37 · Bastien"
+  },
+  {
+   "n": 38,
+   "titre": "Chapitre 38 · Isaure"
+  },
+  {
+   "n": 39,
+   "titre": "Épilogue · Crespin"
+  }
+ ],
+ "reperes": [
+  {
+   "n": 1,
+   "chap": 0,
+   "amb": "fleuve"
+  },
+  {
+   "n": 2,
+   "chap": 0,
+   "amb": "traque"
+  },
+  {
+   "n": 3,
+   "chap": 0,
+   "amb": "cendres"
+  },
+  {
+   "n": 4,
+   "chap": 1,
+   "amb": "hauts"
+  },
+  {
+   "n": 5,
+   "chap": 1,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 6,
+   "chap": 1,
+   "amb": "hauts"
+  },
+  {
+   "n": 7,
+   "chap": 2,
+   "amb": "sel"
+  },
+  {
+   "n": 8,
+   "chap": 2,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 9,
+   "chap": 3,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 10,
+   "chap": 4,
+   "amb": "monts"
+  },
+  {
+   "n": 11,
+   "chap": 4,
+   "amb": "traque"
+  },
+  {
+   "n": 12,
+   "chap": 4,
+   "amb": "monts"
+  },
+  {
+   "n": 13,
+   "chap": 5,
+   "amb": "fleuve"
+  },
+  {
+   "n": 14,
+   "chap": 5,
+   "amb": "geants"
+  },
+  {
+   "n": 15,
+   "chap": 5,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 16,
+   "chap": 5,
+   "amb": "fleuve"
+  },
+  {
+   "n": 17,
+   "chap": 6,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 18,
+   "chap": 6,
+   "amb": "fete"
+  },
+  {
+   "n": 19,
+   "chap": 6,
+   "amb": "nuit"
+  },
+  {
+   "n": 20,
+   "chap": 6,
+   "amb": "geants"
+  },
+  {
+   "n": 21,
+   "chap": 7,
+   "amb": "hauts"
+  },
+  {
+   "n": 22,
+   "chap": 7,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 23,
+   "chap": 7,
+   "amb": "geants"
+  },
+  {
+   "n": 24,
+   "chap": 7,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 25,
+   "chap": 8,
+   "amb": "monts"
+  },
+  {
+   "n": 26,
+   "chap": 8,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 27,
+   "chap": 8,
+   "amb": "monts"
+  },
+  {
+   "n": 28,
+   "chap": 9,
+   "amb": "hauts"
+  },
+  {
+   "n": 29,
+   "chap": 9,
+   "amb": "geants"
+  },
+  {
+   "n": 30,
+   "chap": 9,
+   "amb": "cendres"
+  },
+  {
+   "n": 31,
+   "chap": 9,
+   "amb": "hauts"
+  },
+  {
+   "n": 32,
+   "chap": 10,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 33,
+   "chap": 10,
+   "amb": "fete"
+  },
+  {
+   "n": 34,
+   "chap": 10,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 35,
+   "chap": 11,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 36,
+   "chap": 12,
+   "amb": "fleuve"
+  },
+  {
+   "n": 37,
+   "chap": 12,
+   "amb": "bataille"
+  },
+  {
+   "n": 38,
+   "chap": 12,
+   "amb": "cendres"
+  },
+  {
+   "n": 39,
+   "chap": 13,
+   "amb": "fleuve"
+  },
+  {
+   "n": 40,
+   "chap": 13,
+   "amb": "traque"
+  },
+  {
+   "n": 41,
+   "chap": 14,
+   "amb": "fleuve"
+  },
+  {
+   "n": 42,
+   "chap": 14,
+   "amb": "bataille"
+  },
+  {
+   "n": 43,
+   "chap": 14,
+   "amb": "fleuve"
+  },
+  {
+   "n": 44,
+   "chap": 15,
+   "amb": "fleuve"
+  },
+  {
+   "n": 45,
+   "chap": 15,
+   "amb": "traque"
+  },
+  {
+   "n": 46,
+   "chap": 15,
+   "amb": "fleuve"
+  },
+  {
+   "n": 47,
+   "chap": 16,
+   "amb": "fleuve"
+  },
+  {
+   "n": 48,
+   "chap": 16,
+   "amb": "traque"
+  },
+  {
+   "n": 49,
+   "chap": 17,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 50,
+   "chap": 17,
+   "amb": "nuit"
+  },
+  {
+   "n": 51,
+   "chap": 18,
+   "amb": "traque"
+  },
+  {
+   "n": 52,
+   "chap": 18,
+   "amb": "bataille"
+  },
+  {
+   "n": 53,
+   "chap": 18,
+   "amb": "cendres"
+  },
+  {
+   "n": 54,
+   "chap": 19,
+   "amb": "cendres"
+  },
+  {
+   "n": 55,
+   "chap": 20,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 56,
+   "chap": 20,
+   "amb": "nuit"
+  },
+  {
+   "n": 57,
+   "chap": 21,
+   "amb": "traque"
+  },
+  {
+   "n": 58,
+   "chap": 21,
+   "amb": "bataille"
+  },
+  {
+   "n": 59,
+   "chap": 21,
+   "amb": "cendres"
+  },
+  {
+   "n": 60,
+   "chap": 22,
+   "amb": "fleuve"
+  },
+  {
+   "n": 61,
+   "chap": 22,
+   "amb": "cendres"
+  },
+  {
+   "n": 62,
+   "chap": 23,
+   "amb": "cendres"
+  },
+  {
+   "n": 63,
+   "chap": 23,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 64,
+   "chap": 24,
+   "amb": "traque"
+  },
+  {
+   "n": 65,
+   "chap": 24,
+   "amb": "bataille"
+  },
+  {
+   "n": 66,
+   "chap": 24,
+   "amb": "fleuve"
+  },
+  {
+   "n": 67,
+   "chap": 24,
+   "amb": "nuit"
+  },
+  {
+   "n": 68,
+   "chap": 24,
+   "amb": "fleuve"
+  },
+  {
+   "n": 69,
+   "chap": 25,
+   "amb": "cendres"
+  },
+  {
+   "n": 70,
+   "chap": 25,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 71,
+   "chap": 26,
+   "amb": "bataille"
+  },
+  {
+   "n": 72,
+   "chap": 26,
+   "amb": "cendres"
+  },
+  {
+   "n": 73,
+   "chap": 26,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 74,
+   "chap": 27,
+   "amb": "fleuve"
+  },
+  {
+   "n": 75,
+   "chap": 27,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 76,
+   "chap": 28,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 77,
+   "chap": 28,
+   "amb": "fete"
+  },
+  {
+   "n": 78,
+   "chap": 28,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 79,
+   "chap": 28,
+   "amb": "nuit"
+  },
+  {
+   "n": 80,
+   "chap": 29,
+   "amb": "monts"
+  },
+  {
+   "n": 81,
+   "chap": 29,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 82,
+   "chap": 30,
+   "amb": "geants"
+  },
+  {
+   "n": 83,
+   "chap": 30,
+   "amb": "traque"
+  },
+  {
+   "n": 84,
+   "chap": 30,
+   "amb": "bataille"
+  },
+  {
+   "n": 85,
+   "chap": 30,
+   "amb": "cendres"
+  },
+  {
+   "n": 86,
+   "chap": 31,
+   "amb": "monts"
+  },
+  {
+   "n": 87,
+   "chap": 31,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 88,
+   "chap": 31,
+   "amb": "monts"
+  },
+  {
+   "n": 89,
+   "chap": 31,
+   "amb": "traque"
+  },
+  {
+   "n": 90,
+   "chap": 32,
+   "amb": "monts"
+  },
+  {
+   "n": 91,
+   "chap": 32,
+   "amb": "traque"
+  },
+  {
+   "n": 92,
+   "chap": 32,
+   "amb": "bataille"
+  },
+  {
+   "n": 93,
+   "chap": 33,
+   "amb": "bataille"
+  },
+  {
+   "n": 94,
+   "chap": 33,
+   "amb": "traque"
+  },
+  {
+   "n": 95,
+   "chap": 33,
+   "amb": "cendres"
+  },
+  {
+   "n": 96,
+   "chap": 34,
+   "amb": "cendres"
+  },
+  {
+   "n": 97,
+   "chap": 34,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 98,
+   "chap": 34,
+   "amb": "cendres"
+  },
+  {
+   "n": 99,
+   "chap": 35,
+   "amb": "cendres"
+  },
+  {
+   "n": 100,
+   "chap": 35,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 101,
+   "chap": 36,
+   "amb": "cendres"
+  },
+  {
+   "n": 102,
+   "chap": 36,
+   "amb": "fleuve"
+  },
+  {
+   "n": 103,
+   "chap": 36,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 104,
+   "chap": 36,
+   "amb": "fleuve"
+  },
+  {
+   "n": 105,
+   "chap": 37,
+   "amb": "fleuve"
+  },
+  {
+   "n": 106,
+   "chap": 37,
+   "amb": "traque"
+  },
+  {
+   "n": 107,
+   "chap": 37,
+   "amb": "geants"
+  },
+  {
+   "n": 108,
+   "chap": 37,
+   "amb": "bataille"
+  },
+  {
+   "n": 109,
+   "chap": 37,
+   "amb": "fleuve"
+  },
+  {
+   "n": 110,
+   "chap": 38,
+   "amb": "cendres"
+  },
+  {
+   "n": 111,
+   "chap": 38,
+   "amb": "hauts"
+  },
+  {
+   "n": 112,
+   "chap": 38,
+   "amb": "cendres"
+  },
+  {
+   "n": 113,
+   "chap": 38,
+   "amb": "hauts"
+  },
+  {
+   "n": 114,
+   "chap": 39,
+   "amb": "pouvoir"
+  },
+  {
+   "n": 115,
+   "chap": 39,
+   "amb": "geants"
+  }
+ ]
+}
