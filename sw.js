@@ -1,5 +1,5 @@
-// Hors ligne : l'appli et ses polices sont gardées sur le téléphone. La musique, elle, est dans IndexedDB.
-const VERSION = "peage-bs-v1";
+// Hors ligne : l'appli et ses polices sont gardées sur le téléphone. Les fichiers audio sont dans IndexedDB ; YouTube passe par Internet (jamais mis en cache ici).
+const VERSION = "peage-bs-v2";
 const COQUILLE = ["./", "index.html", "style.css", "app.js", "cues.json", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {
@@ -18,7 +18,7 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== location.origin && !police) return;
   // réseau d'abord (pour les mises à jour), cache si hors ligne
   e.respondWith(
-    fetch(req).then((r) => {
+    fetch(req, police ? undefined : { cache: "no-cache" }).then((r) => {
       if (r && (r.ok || r.type === "opaque")) {
         const copie = r.clone();
         caches.open(VERSION).then((c) => c.put(req, copie));

@@ -31,10 +31,12 @@
   <section id="v-ecoute" class="vue active">
     <div class="repere">
       <div class="note">♪</div>
-      <button id="num" class="num" aria-label="Choisir le repère">1</button>
+      <button id="num" class="num" aria-label="Se repérer dans le livre">1</button>
     </div>
     <div id="amb" class="amb">Le Fleuve</div>
-    <div id="chap" class="chap">Prologue · Rigaud</div>
+    <button id="chap" class="chap">Prologue · Rigaud</button>
+
+    <div id="video" class="video" hidden><div id="yt-lecteur"></div></div>
 
     <div class="piste">
       <div id="piste" class="piste-nom">—</div>
@@ -44,8 +46,7 @@
     <div id="secours" class="secours" hidden>
       <p id="secours-txt"></p>
       <div class="ligne">
-        <button id="btn-yt" class="btn" hidden>Ouvrir la playlist YouTube</button>
-        <button id="btn-ajout" class="btn">Ajouter des morceaux</button>
+        <button id="btn-ajout" class="btn plein">Ajouter un lien YouTube</button>
       </div>
     </div>
 
@@ -67,10 +68,24 @@
     <p class="astuce">À chaque nouveau ♪ dans le livre : <b>Suivant</b>, ou « piste suivante » sur tes écouteurs.</p>
   </section>
 
+  <!-- HISTOIRE -->
+  <section id="v-hist" class="vue">
+    <h2>Où j'en suis</h2>
+    <p id="ou" class="ou"></p>
+    <form id="saut" class="saut">
+      <label for="saut-n">Aller au ♪</label>
+      <input id="saut-n" type="number" inputmode="numeric" min="1" placeholder="n°">
+      <button class="btn plein" type="submit">Y aller</button>
+    </form>
+    <h2>Le livre</h2>
+    <p class="intro">Touche un chapitre pour aller à son début, ou le ♪ précis où tu en es.</p>
+    <div id="sommaire"></div>
+  </section>
+
   <!-- AMBIANCES -->
   <section id="v-amb" class="vue">
     <h2>Les ambiances</h2>
-    <p class="intro">Pour chaque ambiance, ajoute tes morceaux (ils restent sur ton téléphone) et, si tu veux, colle le lien de ta playlist YouTube en secours.</p>
+    <p class="intro">Dans YouTube, sous une vidéo : <b>Partager → Copier le lien</b>. Colle-le dans la bonne ambiance. Tu peux en mettre plusieurs, un par ligne : ils tournent.</p>
     <div id="liste-amb"></div>
     <h2>Réglages</h2>
     <div class="reglage">
@@ -78,7 +93,10 @@
       <input id="fondu" type="range" min="0" max="10" step="1" value="4">
     </div>
     <div class="reglage">
-      <label><input id="alea" type="checkbox" checked> Morceaux dans le désordre</label>
+      <label><input id="alea" type="checkbox" checked> Vidéos dans le désordre</label>
+    </div>
+    <div class="reglage">
+      <label><input id="reprise" type="checkbox" checked> Reprendre chaque vidéo là où elle s'était arrêtée</label>
     </div>
     <div class="reglage">
       <span id="stockage" class="petit"></span>
@@ -89,11 +107,13 @@
   <section id="v-aide" class="vue">
     <h2>Mode d'emploi</h2>
     <ol class="aide">
-      <li><b>Installer l'appli.</b> Dans Brave, menu ⋮ → « Ajouter à l'écran d'accueil ». Elle marche ensuite sans Internet.</li>
-      <li><b>Mettre ta musique.</b> Onglet « Ambiances » : pour chacune, « Ajouter des morceaux » et choisis les fichiers (tu peux en sélectionner plusieurs d'un coup). Rien n'est envoyé sur Internet.</li>
-      <li><b>Lire.</b> Ouvre le livre. Au premier ♪, appuie sur ▶. À chaque nouveau ♪, appuie sur <b>Suivant</b> ou sur « piste suivante » de tes écouteurs (souvent un double appui). Le numéro de l'appli doit être celui du livre ; sinon touche le grand numéro pour te recaler.</li>
-      <li><b>Écran éteint.</b> La musique continue. Si Android la coupe au bout d'un moment : Paramètres → Applications → Brave → Batterie → « Non restreinte ».</li>
-      <li><b>Secours YouTube.</b> Si une ambiance n'a pas encore de fichiers, l'appli propose d'ouvrir ta playlist YouTube. Pour qu'elle continue écran éteint : Brave → Paramètres → Médias → « Lecture en arrière-plan ».</li>
+      <li><b>Installer l'appli.</b> Dans Brave, menu ⋮ → « Ajouter à l'écran d'accueil ».</li>
+      <li><b>Mettre ta musique.</b> Dans YouTube, sous une vidéo : Partager → Copier le lien. Colle-le dans la bonne ambiance (onglet « Ambiances »), un lien par ligne.</li>
+      <li><b>Lire.</b> Au premier ♪ du livre, appuie sur ▶. À chaque nouveau ♪ : <b>Suivant</b>, ou « piste suivante » sur tes écouteurs (souvent un double appui). La vidéo change toute seule, avec un fondu, et l'ancienne s'arrête.</li>
+      <li><b>Se repérer.</b> Onglet « Histoire », ou touche le grand numéro : choisis le chapitre ou le ♪ où tu en es.</li>
+      <li><b>Écran éteint.</b> Paramètres du téléphone → Applications → Brave → Batterie → « Non restreinte ». Si la musique s'arrête quand l'écran s'éteint, rallume-le : elle repart toute seule.</li>
+      <li><b>Qualité et Internet.</b> La vidéo est affichée en petit, donc YouTube la charge en basse qualité. Il faut Internet (le Wi-Fi, c'est mieux). Chaque vidéo reprend là où elle s'était arrêtée.</li>
+      <li><b>Un ⚠ sur un lien ?</b> La vidéo ne peut pas être lue ici : son auteur la bloque hors de YouTube, ou elle est privée ou supprimée. Prends-en une autre.</li>
     </ol>
     <p class="petit">Rien de l'histoire n'est montré ici : l'appli n'affiche jamais l'ambiance d'un repère avant que tu y sois.</p>
   </section>
@@ -101,21 +121,10 @@
 
 <nav class="onglets">
   <button data-vue="v-ecoute" class="actif">Écoute</button>
+  <button data-vue="v-hist">Histoire</button>
   <button data-vue="v-amb">Ambiances</button>
   <button data-vue="v-aide">Aide</button>
 </nav>
-
-<!-- Choix du repère -->
-<div id="feuille" class="feuille" hidden>
-  <div class="feuille-boite">
-    <div class="feuille-tete">
-      <h3>Aller au chapitre</h3>
-      <button id="fermer" class="x" aria-label="Fermer">✕</button>
-    </div>
-    <div id="grille-chap" class="grille"></div>
-    <div id="reperes-chap" class="reperes"></div>
-  </div>
-</div>
 
 <input id="fichiers" type="file" accept="audio/*" multiple hidden>
 <audio id="a0" preload="auto"></audio>
